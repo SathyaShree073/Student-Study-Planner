@@ -1,0 +1,38 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf2ff;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    width: 70%;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: #2457a7;
+}
+
+input {
+    padding: 12px;
+    width: 55%;
+}
+
+button {
+    padding: 12px;
+    background: #2457a7;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+li {
+    margin: 12px;
+    padding: 10px;
+    background: #eaf2ff;
+    list-style: none;
+}
